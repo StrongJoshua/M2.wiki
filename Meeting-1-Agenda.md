@@ -6,6 +6,7 @@ Add everyone
 * Kevinlun
 * Strongjoshua
 * gnoziere
+
 Unzip m2 file into repo
 Clone project to everyone's pc
 M2 assignment

@@ -1,11 +1,11 @@
 * Setup git repo
 * Public/private on gt
 * Add everyone
-* Rajminster
-* Beaumitch
-* Kevinlun
-* Strongjoshua
-* gnoziere
+ * Rajminster
+ * Beaumitch
+ * Kevinlun
+ * Strongjoshua
+ * gnoziere
 * Unzip m2 file into repo
 * Clone project to everyone's pc
 * M2 assignment
